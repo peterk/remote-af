@@ -1,4 +1,4 @@
-pyarrow==14.0.2
+pyarrow==26.0.1
 pandas==2.1.1
 duckdb==0.9.1
 matplotlib==3.7.2
